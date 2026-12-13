@@ -1,18 +1,18 @@
 variable "sa_key_file" {
-  description = "Путь к ключу сервисного аккаунта tf-sa (полный путь, без ~)"
+  description = "путь"
   type        = string
 }
 variable "cloud_id" { type = string }
 variable "folder_id" { type = string }
 
 variable "ssh_pubkey" {
-  description = "Публичный SSH-ключ, который попадёт на ВМ"
+  description = "SSH"
   type        = string
   default     = "~/.ssh/hw4.pub"
 }
 
 variable "my_ip_cidr" {
-  description = "Мой внешний IP x.x.x.x/32 (пока не используется: ingress-правила запрещены политикой облака)"
+  description = "ingress-правила запрещены"
   type        = string
   default     = ""
 }
