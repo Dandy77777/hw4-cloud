@@ -1,4 +1,3 @@
-# ---------- Сеть ----------
 resource "yandex_vpc_network" "net" {
   name = "hw4-net"
 }
@@ -10,15 +9,11 @@ resource "yandex_vpc_subnet" "subnet_a" {
   v4_cidr_blocks = [var.subnet_cidr]
 }
 
-# ---------- Группа безопасности ----------
-# Используется группа сети по умолчанию (ingress-правила в облаке запрещены)
 
-# ---------- Образ ----------
 data "yandex_compute_image" "ubuntu" {
   family = "ubuntu-2204-lts"
 }
 
-# ---------- ВМ ----------
 resource "yandex_compute_instance" "vm" {
   name        = "hw4-vm-1"
   hostname    = "hw4-vm-1"
