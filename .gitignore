@@ -5,7 +5,13 @@
 !*.tfvars.example
 crash.log
 *.json
-!images/*.json
 *.pem
 *.key
 .env
+tfplan
+plan.txt
+.DS_Store
+diag*.txt
+images/
+level8/
+level10/
